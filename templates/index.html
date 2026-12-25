@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Bug Reporter</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AI Bug Reporter</h1>
+
+        <p>Intelligent Software Bug Classification System</p>
+
+        <label>Enter Bug Description</label>
+
+        <textarea id="description"
+            placeholder="Describe the software bug here...">
+        </textarea>
+
+        <button onclick="predictBug()">Analyze Bug</button>
+
+        <button onclick="clearData()">Clear</button>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

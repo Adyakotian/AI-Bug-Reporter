@@ -1,0 +1,61 @@
+description,category
+Login button is not clickable,UI
+Text is overlapping on homepage,UI
+Menu is not displaying properly,UI
+Submit button is missing,UI
+Image is not visible,UI
+Navigation bar is broken,UI
+Font size is incorrect,UI
+Dropdown menu is not opening,UI
+Page layout is not aligned,UI
+Icons are not displaying,UI
+Unable to connect to database,Database
+User details are not saving in database,Database
+Database query returns an error,Database
+Records are missing from database,Database
+Duplicate database records created,Database
+Unable to retrieve customer data,Database
+Database table is not updating,Database
+SQL query execution failed,Database
+Stored database information is incorrect,Database
+Database connection timeout,Database
+Website is loading very slowly,Performance
+Application takes too much time to open,Performance
+Page response is extremely slow,Performance
+Application consumes too much memory,Performance
+High CPU usage during execution,Performance
+Dashboard takes too long to load,Performance
+System freezes during execution,Performance
+Application response time is very high,Performance
+Website becomes slow during peak usage,Performance
+Large files take too much time to process,Performance
+Server connection failed,Network
+Internet connection is not working,Network
+Unable to connect to server,Network
+Network request failed,Network
+API connection timeout,Network
+Connection to remote server lost,Network
+Network response unavailable,Network
+Unable to send request to server,Network
+Server is unreachable,Network
+Network connection keeps disconnecting,Network
+Unauthorized access to user account,Security
+Password is visible without encryption,Security
+User can access restricted pages,Security
+Authentication can be bypassed,Security
+Sensitive information is exposed,Security
+Invalid users are able to log in,Security
+Access control is not working,Security
+Password validation is not working,Security
+Unauthorized access is not blocked,Security
+Session remains active after logout,Security
+Password reset is not working,Functional
+Shopping cart is not updating,Functional
+Search function returns wrong results,Functional
+Application crashes after clicking save,Functional
+User registration is not working,Functional
+File upload functionality has failed,Functional
+Calculation produces incorrect results,Functional
+Email notification is not being sent,Functional
+Order cancellation is not working,Functional
+Application does not perform requested operation,Functional
